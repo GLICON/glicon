@@ -1,7 +1,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:4F46E5,50:0EA5E9,100:14B8A6&height=190&section=header&text=Adebayo%20Atkinson&fontSize=46&fontColor=ffffff&fontAlignY=36&desc=Data%20Engineer%20%C2%B7%20United%20Kingdom&descSize=18&descAlignY=58" width="100%" alt="Adebayo Atkinson – Data Engineer"/>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&duration=3000&pause=900&color=0EA5E9&center=true&vCenter=true&width=860&lines=Building+reliable+ETL%2FELT+data+pipelines;Python+%C2%B7+SQL+%C2%B7+PySpark+%C2%B7+Apache+Spark+%C2%B7+Databricks;Snowflake+%C2%B7+Airflow+%C2%B7+Azure+Data+Factory+%C2%B7+Power+BI+%C2%B7+AWS+%C2%B7+Azure;Open+to+Data+Engineer+roles+in+the+UK" alt="Typing banner"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=20&duration=3000&pause=900&color=0EA5E9&center=true&vCenter=true&width=860&lines=Building+reliable+ETL%2FELT+data+pipelines;Python+%C2%B7+SQL+%C2%B7+PySpark+%C2%B7+Apache+Spark+%C2%B7+Databricks;Dagster+%C2%B7+Airflow+%C2%B7+Azure+Data+Factory+%C2%B7+Power+BI+%C2%B7+AWS+%C2%B7+Azure;Open+to+Data+Engineer+roles+in+the+UK" alt="Typing banner"/>
 </p>
 
 <p align="center">
